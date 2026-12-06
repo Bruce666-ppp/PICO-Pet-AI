@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "mapping_version": "wjx-exPZmnU-v1",
+  "questionnaire_title": "宠物选择偏好与生活方式匹配度调查",
+  "questionnaire_reference": {
+    "url": "https://v.wjx.cn/vm/exPZmnU.aspx",
+    "verified_date": "2026-12-06",
+    "evidence": "Matched the original form's input values, option labels and numbered headings to the supplied export."
+  },
+  "expected_records": 156,
+  "metadata_columns": [
+    "序号",
+    "提交答卷时间",
+    "所用时间",
+    "来源",
+    "来源详情",
+    "来自IP"
+  ],
+  "other_allergy_text_column": "11(J.其他过敏原填空内容)",
+  "questions": [
+    {
+      "id": "Q1",
+      "feature": "space",
+      "title_en": "Available activity space",
+      "title_zh": "可提供的活动空间",
+      "unit": "m²",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "1. 您能够为宠物提供多大的活动空间（平方米）?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 0.1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "不足3平方米",
+          "label_en": "Under 3",
+          "lower": 0,
+          "upper": 3,
+          "upper_inclusive": false
+        },
+        {
+          "code": 2,
+          "label_zh": "3至不足6平方米",
+          "label_en": "3 to under 6",
+          "lower": 3,
+          "upper": 6,
+          "upper_inclusive": false
+        },
+        {
+          "code": 3,
+          "label_zh": "6至不足8平方米",
+          "label_en": "6 to under 8",
+          "lower": 6,
+          "upper": 8,
+          "upper_inclusive": false
+        },
+        {
+          "code": 4,
+          "label_zh": "8至不足10平方米",
+          "label_en": "8 to under 10",
+          "lower": 8,
+          "upper": 10,
+          "upper_inclusive": false
+        },
+        {
+          "code": 5,
+          "label_zh": "10至不足12平方米",
+          "label_en": "10 to under 12",
+          "lower": 10,
+          "upper": 12,
+          "upper_inclusive": false
+        },
+        {
+          "code": 6,
+          "label_zh": "12至不足15平方米",
+          "label_en": "12 to under 15",
+          "lower": 12,
+          "upper": 15,
+          "upper_inclusive": false
+        },
+        {
+          "code": 7,
+          "label_zh": "15至不足30平方米",
+          "label_en": "15 to under 30",
+          "lower": 15,
+          "upper": 30,
+          "upper_inclusive": false
+        },
+        {
+          "code": 8,
+          "label_zh": "30平方米及以上",
+          "label_en": "30 or more",
+          "lower": 30,
+          "upper": null,
+          "upper_inclusive": false,
+          "sampling_upper": 45,
+          "sampling_assumption": "Cap the open-ended sampling band at its lower bound plus the previous option's width."
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "feature": "time",
+      "title_en": "Daily pet-care time",
+      "title_zh": "每日照护时间",
+      "unit": "hours/day",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "2. 您每天能够投入多少时间照顾宠物?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 0.1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "不足1小时",
+          "label_en": "Under 1",
+          "lower": 0,
+          "upper": 1,
+          "upper_inclusive": false
+        },
+        {
+          "code": 2,
+          "label_zh": "1至不足1.5小时",
+          "label_en": "1 to under 1.5",
+          "lower": 1,
+          "upper": 1.5,
+          "upper_inclusive": false
+        },
+        {
+          "code": 3,
+          "label_zh": "1.5至不足2小时",
+          "label_en": "1.5 to under 2",
+          "lower": 1.5,
+          "upper": 2,
+          "upper_inclusive": false
+        },
+        {
+          "code": 4,
+          "label_zh": "2至不足3小时",
+          "label_en": "2 to under 3",
+          "lower": 2,
+          "upper": 3,
+          "upper_inclusive": false
+        },
+        {
+          "code": 5,
+          "label_zh": "3至不足5小时",
+          "label_en": "3 to under 5",
+          "lower": 3,
+          "upper": 5,
+          "upper_inclusive": false
+        },
+        {
+          "code": 6,
+          "label_zh": "5小时及以上",
+          "label_en": "5 or more",
+          "lower": 5,
+          "upper": null,
+          "upper_inclusive": false,
+          "sampling_upper": 7,
+          "sampling_assumption": "Cap the open-ended sampling band at its lower bound plus the previous option's width."
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "feature": "budget",
+      "title_en": "Monthly pet-care budget",
+      "title_zh": "每月饲养预算",
+      "unit": "HKD/month",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "3. 您每月能够承担多少宠物饲养费用（港币HKD）?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "不足250港币",
+          "label_en": "Under 250",
+          "lower": 0,
+          "upper": 250,
+          "upper_inclusive": false
+        },
+        {
+          "code": 2,
+          "label_zh": "250至不足400港币",
+          "label_en": "250 to under 400",
+          "lower": 250,
+          "upper": 400,
+          "upper_inclusive": false
+        },
+        {
+          "code": 3,
+          "label_zh": "400至不足500港币",
+          "label_en": "400 to under 500",
+          "lower": 400,
+          "upper": 500,
+          "upper_inclusive": false
+        },
+        {
+          "code": 4,
+          "label_zh": "500至不足550港币",
+          "label_en": "500 to under 550",
+          "lower": 500,
+          "upper": 550,
+          "upper_inclusive": false
+        },
+        {
+          "code": 5,
+          "label_zh": "550至不足600港币",
+          "label_en": "550 to under 600",
+          "lower": 550,
+          "upper": 600,
+          "upper_inclusive": false
+        },
+        {
+          "code": 6,
+          "label_zh": "600至不足650港币",
+          "label_en": "600 to under 650",
+          "lower": 600,
+          "upper": 650,
+          "upper_inclusive": false
+        },
+        {
+          "code": 7,
+          "label_zh": "650至不足900港币",
+          "label_en": "650 to under 900",
+          "lower": 650,
+          "upper": 900,
+          "upper_inclusive": false
+        },
+        {
+          "code": 8,
+          "label_zh": "900至不足1500港币",
+          "label_en": "900 to under 1500",
+          "lower": 900,
+          "upper": 1500,
+          "upper_inclusive": false
+        },
+        {
+          "code": 9,
+          "label_zh": "1500港币及以上",
+          "label_en": "1500 or more",
+          "lower": 1500,
+          "upper": null,
+          "upper_inclusive": false,
+          "sampling_upper": 2100,
+          "sampling_assumption": "Cap the open-ended sampling band at its lower bound plus the previous option's width."
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "feature": "years",
+      "title_en": "Long-term care commitment",
+      "title_zh": "饲养承诺年限",
+      "unit": "years",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "4. 您能够承诺承担多少年的宠物饲养责任?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 0.1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "不足3年",
+          "label_en": "Under 3",
+          "lower": 0,
+          "upper": 3,
+          "upper_inclusive": false
+        },
+        {
+          "code": 2,
+          "label_zh": "3至不足6年",
+          "label_en": "3 to under 6",
+          "lower": 3,
+          "upper": 6,
+          "upper_inclusive": false
+        },
+        {
+          "code": 3,
+          "label_zh": "6至不足10年",
+          "label_en": "6 to under 10",
+          "lower": 6,
+          "upper": 10,
+          "upper_inclusive": false
+        },
+        {
+          "code": 4,
+          "label_zh": "10至不足12年",
+          "label_en": "10 to under 12",
+          "lower": 10,
+          "upper": 12,
+          "upper_inclusive": false
+        },
+        {
+          "code": 5,
+          "label_zh": "12至不足15年",
+          "label_en": "12 to under 15",
+          "lower": 12,
+          "upper": 15,
+          "upper_inclusive": false
+        },
+        {
+          "code": 6,
+          "label_zh": "15年及以上",
+          "label_en": "15 or more",
+          "lower": 15,
+          "upper": null,
+          "upper_inclusive": false,
+          "sampling_upper": 18,
+          "sampling_assumption": "Cap the open-ended sampling band at its lower bound plus the previous option's width."
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "feature": "activity",
+      "title_en": "Preferred activity level",
+      "title_zh": "偏好活跃程度",
+      "unit": "level",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "5. 您更喜欢哪种活跃程度的宠物?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "conversion": "ordinal_value",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "非常安静",
+          "label_en": "Very quiet",
+          "value": 1
+        },
+        {
+          "code": 2,
+          "label_zh": "偶尔活跃",
+          "label_en": "Occasionally active",
+          "value": 2
+        },
+        {
+          "code": 3,
+          "label_zh": "适中",
+          "label_en": "Moderate",
+          "value": 3
+        },
+        {
+          "code": 4,
+          "label_zh": "活跃",
+          "label_en": "Active",
+          "value": 4
+        },
+        {
+          "code": 5,
+          "label_zh": "非常活跃",
+          "label_en": "Very active",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "feature": "noise",
+      "title_en": "Noise tolerance",
+      "title_zh": "噪音接受程度",
+      "unit": "level",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "6. 您对宠物产生的噪音有多大的接受程度?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "conversion": "ordinal_value",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "非常低",
+          "label_en": "Very low",
+          "value": 1
+        },
+        {
+          "code": 2,
+          "label_zh": "较低",
+          "label_en": "Low",
+          "value": 2
+        },
+        {
+          "code": 3,
+          "label_zh": "适中",
+          "label_en": "Moderate",
+          "value": 3
+        },
+        {
+          "code": 4,
+          "label_zh": "较高",
+          "label_en": "High",
+          "value": 4
+        },
+        {
+          "code": 5,
+          "label_zh": "非常高",
+          "label_en": "Very high",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "feature": "grooming",
+      "title_en": "Cleaning and grooming capacity",
+      "title_zh": "清洁与护理能力",
+      "unit": "level",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "7. 您能够承担多大程度的宠物清洁与护理工作?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "conversion": "ordinal_value",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "非常低",
+          "label_en": "Very low",
+          "value": 1
+        },
+        {
+          "code": 2,
+          "label_zh": "较低",
+          "label_en": "Low",
+          "value": 2
+        },
+        {
+          "code": 3,
+          "label_zh": "适中",
+          "label_en": "Moderate",
+          "value": 3
+        },
+        {
+          "code": 4,
+          "label_zh": "较高",
+          "label_en": "High",
+          "value": 4
+        },
+        {
+          "code": 5,
+          "label_zh": "非常高",
+          "label_en": "Very high",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "feature": "experience",
+      "title_en": "Pet ownership experience",
+      "title_zh": "宠物饲养经验",
+      "unit": "level",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "8. 您目前具有怎样的宠物饲养经验?",
+      "permitted_values": [
+        1,
+        2,
+        3
+      ],
+      "conversion": "ordinal_value",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "无经验",
+          "label_en": "None",
+          "value": 0
+        },
+        {
+          "code": 2,
+          "label_zh": "有一定经验",
+          "label_en": "Some experience",
+          "value": 1
+        },
+        {
+          "code": 3,
+          "label_zh": "经验丰富",
+          "label_en": "Experienced",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "feature": "pet_allowed",
+      "title_en": "Housing permission",
+      "title_zh": "居所是否允许饲养",
+      "unit": "boolean",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "9. 您目前的居住场所是否允许饲养宠物?",
+      "permitted_values": [
+        1,
+        2
+      ],
+      "conversion": "boolean",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "是",
+          "label_en": "Yes",
+          "value": true
+        },
+        {
+          "code": 2,
+          "label_zh": "否",
+          "label_en": "No",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "feature": "backup",
+      "title_en": "Backup care arrangements",
+      "title_zh": "备用照护安排",
+      "unit": "boolean",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "10. 当您外出或遇到紧急情况时，是否具有可靠的备用宠物照护安排?",
+      "permitted_values": [
+        1,
+        2
+      ],
+      "conversion": "boolean",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "是",
+          "label_en": "Yes",
+          "value": true
+        },
+        {
+          "code": 2,
+          "label_zh": "否",
+          "label_en": "No",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "feature": "allergy",
+      "title_en": "Reported allergy or uncertainty",
+      "title_zh": "报告过敏或不确定",
+      "unit": "checkbox",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "conversion": "multi_select",
+      "permitted_values": [
+        0,
+        1
+      ],
+      "encoding": "One binary export column per original option. 1 = selected.",
+      "consistency_rule": "Select at least one option. No-known-allergy cannot accompany a positive or uncertain selection.",
+      "options": [
+        {
+          "code": 1,
+          "column": "11. 您目前有哪些已知的动物相关过敏情况?(A. 无已知动物相关过敏)",
+          "label_zh": "无已知动物相关过敏",
+          "meaning": "none"
+        },
+        {
+          "code": 2,
+          "column": "11(B. 猫)",
+          "label_zh": "猫",
+          "meaning": "cat"
+        },
+        {
+          "code": 3,
+          "column": "11(C. 狗)",
+          "label_zh": "狗",
+          "meaning": "small_dog"
+        },
+        {
+          "code": 4,
+          "column": "11(D. 兔子)",
+          "label_zh": "兔子",
+          "meaning": "rabbit"
+        },
+        {
+          "code": 5,
+          "column": "11(E. 仓鼠)",
+          "label_zh": "仓鼠",
+          "meaning": "hamster"
+        },
+        {
+          "code": 6,
+          "column": "11(F. 刺猬)",
+          "label_zh": "刺猬",
+          "meaning": "hedgehog"
+        },
+        {
+          "code": 7,
+          "column": "11(G. 豹纹守宫)",
+          "label_zh": "豹纹守宫",
+          "meaning": "leopard_gecko"
+        },
+        {
+          "code": 8,
+          "column": "11(H. 虎皮鹦鹉)",
+          "label_zh": "虎皮鹦鹉",
+          "meaning": "budgie"
+        },
+        {
+          "code": 9,
+          "column": "11(I. 观赏鱼)",
+          "label_zh": "观赏鱼",
+          "meaning": "aquarium"
+        },
+        {
+          "code": 10,
+          "column": "11(J. 其他过敏原)",
+          "label_zh": "其他过敏原",
+          "meaning": "other"
+        },
+        {
+          "code": 11,
+          "column": "11(K. 不确定具体过敏原)",
+          "label_zh": "不确定具体过敏原",
+          "meaning": "uncertain"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "feature": "alone_hours",
+      "title_en": "Continuous time away",
+      "title_zh": "连续离家时长",
+      "unit": "hours",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "12. 在普通工作日或上学日，您通常会连续离家多长时间?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "0至不足4小时",
+          "label_en": "Under 4",
+          "lower": 0,
+          "upper": 4,
+          "upper_inclusive": false
+        },
+        {
+          "code": 2,
+          "label_zh": "4至不足8小时",
+          "label_en": "4 to under 8",
+          "lower": 4,
+          "upper": 8,
+          "upper_inclusive": false
+        },
+        {
+          "code": 3,
+          "label_zh": "8至不足10小时",
+          "label_en": "8 to under 10",
+          "lower": 8,
+          "upper": 10,
+          "upper_inclusive": false
+        },
+        {
+          "code": 4,
+          "label_zh": "10至不足12小时",
+          "label_en": "10 to under 12",
+          "lower": 10,
+          "upper": 12,
+          "upper_inclusive": false
+        },
+        {
+          "code": 5,
+          "label_zh": "12至16小时",
+          "label_en": "12–16",
+          "lower": 12,
+          "upper": 16,
+          "upper_inclusive": true
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "feature": "away_nights",
+      "title_en": "Nights away per month",
+      "title_zh": "每月外宿晚数",
+      "unit": "nights/month",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "13. 在通常的一个月内，您有多少晚不在家过夜?",
+      "permitted_values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "conversion": "interval_uniform_grid",
+      "step": 1,
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "0晚",
+          "label_en": "0",
+          "lower": 0,
+          "upper": 0,
+          "upper_inclusive": true
+        },
+        {
+          "code": 2,
+          "label_zh": "1至2晚",
+          "label_en": "1–2",
+          "lower": 1,
+          "upper": 2,
+          "upper_inclusive": true
+        },
+        {
+          "code": 3,
+          "label_zh": "3至5晚",
+          "label_en": "3–5",
+          "lower": 3,
+          "upper": 5,
+          "upper_inclusive": true
+        },
+        {
+          "code": 4,
+          "label_zh": "6至10晚",
+          "label_en": "6–10",
+          "lower": 6,
+          "upper": 10,
+          "upper_inclusive": true
+        },
+        {
+          "code": 5,
+          "label_zh": "11至20晚",
+          "label_en": "11–20",
+          "lower": 11,
+          "upper": 20,
+          "upper_inclusive": true
+        },
+        {
+          "code": 6,
+          "label_zh": "21至30晚",
+          "label_en": "21–30",
+          "lower": 21,
+          "upper": 30,
+          "upper_inclusive": true
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "feature": "habitat_control",
+      "title_en": "Specialised habitat management",
+      "title_zh": "专门饲养环境管理",
+      "unit": "boolean",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "14. 您是否能够为宠物设置专门的饲养环境，并定期监测其温度?",
+      "permitted_values": [
+        1,
+        2
+      ],
+      "conversion": "boolean",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "是",
+          "label_en": "Yes",
+          "value": true
+        },
+        {
+          "code": 2,
+          "label_zh": "否",
+          "label_en": "No",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "feature": "live_insects",
+      "title_en": "Live feeder insect preparation",
+      "title_zh": "活体饲料昆虫准备",
+      "unit": "boolean",
+      "verification_status": "verified",
+      "missing_value_handling": "Flag the response and exclude incomplete records from analysis.",
+      "column": "15. 您是否能够准备并处理用于喂养宠物的活体饲料昆虫?",
+      "permitted_values": [
+        1,
+        2
+      ],
+      "conversion": "boolean",
+      "options": [
+        {
+          "code": 1,
+          "label_zh": "是",
+          "label_en": "Yes",
+          "value": true
+        },
+        {
+          "code": 2,
+          "label_zh": "否",
+          "label_en": "No",
+          "value": false
+        }
+      ]
+    }
+  ]
+}

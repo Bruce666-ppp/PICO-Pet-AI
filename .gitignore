@@ -13,3 +13,14 @@ node_modules/
 *.key
 data/*.sqlite3-*
 _site/
+.research_private/
+*.xlsx
+*.xlsm
+*.xls
+PICO_Pet_Ownership_Survey_Responses_*.csv
+PICO_Anonymized_Survey_Responses_*.csv
+data/synthetic_survey_v1/*
+!data/synthetic_survey_v1/DATASET_CARD.md
+artifacts/survey_informed_v1/
+artifacts/historical_v2/
+.survey-dataset-*/

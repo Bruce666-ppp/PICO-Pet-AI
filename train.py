@@ -157,6 +157,14 @@ def main():
     train_ids={r[0] for r in tr};val_ids={r[0] for r in va};test_ids={r[0] for r in te};n=len(ids)
     source=({'real':'real_user_labels','synthetic':'synthetic_generated_dataset','upload':'uploaded_user_data'}[a.data_source]
             if a.csv else 'synthetic_rule_distillation')
+    out = Path(a.out).resolve()
+    if 'synthetic_survey_informed_v1' in sources:
+        if sources != {'synthetic_survey_informed_v1'} or a.data_source != 'synthetic':
+            parser.error('Train survey-informed targets as a separate synthetic experiment.')
+        experiment_dir = BASE / 'artifacts/survey_informed_v1'
+        if out.is_relative_to(BASE) and out != experiment_dir and not out.is_relative_to(BASE / '.research_private'):
+            parser.error('Use artifacts/survey_informed_v1 or a separate local research output directory.')
+        source = 'synthetic_survey_informed_v1'
     dataset_sha=hashlib.sha256(Path(a.csv).read_bytes()).hexdigest() if a.csv else None
     x,y=tensors(tr); vx,vy=tensors(va); tx,ty=tensors(te)
     model=PetMLP(); opt=torch.optim.Adam(model.parameters(),lr=.002,weight_decay=1e-5)
@@ -191,8 +199,13 @@ def main():
        'rule_mse':float(np.mean((baseline-labels)**2)),
        'eligible_test_rows':len(eligible_indices),
        'eligible_model_mse':float(np.mean((pred[eligible_indices]-labels[eligible_indices])**2)) if eligible_indices else None,
-       'model_ranking':ndcg(te,pred),'rule_ranking':ndcg(te,baseline),'history':history}
-    out=__import__('pathlib').Path(a.out); out.mkdir(parents=True,exist_ok=True)
+       'eligible_rule_mse':float(np.mean((baseline[eligible_indices]-labels[eligible_indices])**2)) if eligible_indices else None,
+       'model_ranking':ndcg(te,pred),'rule_ranking':ndcg(te,baseline),'history':history,
+       'epochs_completed':len(history),
+       'training_config':{'max_epochs':a.epochs,'architecture':[24,64,32,16,1],
+           'activation':'ReLU','score_conversion':'sigmoid','loss':'BCEWithLogitsLoss','optimizer':'Adam',
+           'learning_rate':.002,'weight_decay':1e-5,'batch_size':256,'patience':12,'minimum_improvement':1e-5}}
+    out.mkdir(parents=True,exist_ok=True)
     # Write temporary checkpoint first; readers never observe a partially written model.
     tmp=out/'model.tmp'
     torch.save({'state_dict':state,'schema':SCHEMA,'catalog_hash':CATALOG_HASH,'source':metrics['source'],'dataset_sha256':dataset_sha},tmp)

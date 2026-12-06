@@ -4,6 +4,29 @@
 
 Pico is a pet recommendation and virtual companionship platform for people preparing to care for a pet. Its care profiles, lifestyle quiz and explainable recommendations help visitors get to know real pets and virtual companions.
 
+## Data Provenance and Experimental Reproducibility
+
+The HKU IDAT7215 questionnaire supplied 156 responses across 15 numbered questions. All 156 passed the checks for the 32-column export. The original form verified all option codes, including eleven Q11 checkboxes. This course sample has no representative sampling frame. The original workbook and the sanitised row-level CSV and XLSX are handled locally.
+
+The workflow estimates category frequencies and five prespecified relationships from the cleaned survey. It samples 6,000 new profiles from empirical marginals and smoothed conditional distributions. Verified option bands govern physical values, with documented grids and open-ended caps. The existing expert system generates rule-derived targets for eight real pets, giving 48,000 pairs. All pairs for each user stay together in the 4,200/900/900 split. Synthetic rows add no independent questionnaire evidence.
+
+The separate 24 → 64 → 32 → 16 → 1 PyTorch experiment reached its best validation loss at epoch 67 and stopped at epoch 79. On 7,200 held-out pairs, MLP MSE was **0.004243** and NDCG@3 was **0.989584**. The expert system achieved **0.000854** and **0.992187**. These scores measure agreement with generated targets. The original 54,000-pair experiment and its reported figures retain their historical provenance. Model Lab can display either archive through read-only data.
+
+Install the local research dependencies and run the following commands from the repository root with an authorised copy of the workbook. The [reproduction guide](docs/EXPERIMENT_REPRODUCTION.md) includes environment setup on Windows, macOS and Linux.
+
+```bash
+python -m pip install -r requirements-research.txt
+python analyze_survey.py --input "PICO_Pet_Ownership_Survey_Responses_156.xlsx"
+python generate_survey_informed_dataset.py --users 6000 --seed 2026 --split-seed 42 --out data/synthetic_survey_v1
+python train.py --csv data/synthetic_survey_v1/ratings.csv --data-source synthetic --epochs 100 --seed 42 --out artifacts/survey_informed_v1
+python evaluate_survey_experiment.py
+python reproduce_figures.py --experiment survey_informed_v1
+python reproduce_figures.py --experiment historical_v2
+python -m pytest
+```
+
+The [data provenance notes](docs/DATA_PROVENANCE.md) explain sampling, small-cell pooling, label generation and comparisons with the archive. See the [survey card](data/survey/SURVEY_DATA_CARD.md), [synthetic dataset card](data/synthetic_survey_v1/DATASET_CARD.md) and [suggested report amendments](docs/REPORT_AMENDMENTS.md).
+
 ## Online Demo and Full Application
 
 GitHub Pages provides the public entry point, pet profiles, a comparison list and 3D desktop pets. Once hosting is configured, **Pet Quiz** opens the full Flask application on its own HTTPS origin. Flask runs the bundled PyTorch model and expert rules and supports feedback, community posting and PDF attachments. The public Model Lab shows training charts. The local version also supports uploading data and training.

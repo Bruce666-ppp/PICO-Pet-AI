@@ -1,2 +1,4 @@
 # Keep the training dataset bytes used by the recorded SHA-256 fingerprints.
 data/synthetic_v2/** -text
+# Keep the verified codebook byte-for-byte comparable on Windows and Unix.
+data/survey/question_mapping.json text eol=lf

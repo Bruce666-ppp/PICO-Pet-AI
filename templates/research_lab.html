@@ -1,0 +1,61 @@
+<section class="panel research-lab" id="research-lab" aria-labelledby="research-heading"
+         data-research-url="{{ './snapshot/research.json' if pages_preview else '/api/research' }}">
+  <div class="research-header">
+    <div>
+      <h3 id="research-heading" data-en="Survey Analysis &amp; Data Provenance">Survey Analysis &amp; Data Provenance</h3>
+      <p class="small" data-en="Course questionnaire, synthetic targets and archived model evaluation.">Course questionnaire, synthetic targets and archived model evaluation.</p>
+    </div>
+    <label class="research-control"><span data-en="Language">Language</span>
+      <select id="research-language"><option value="en">English</option><option value="zh" data-en="Chinese (Simplified)">Chinese (Simplified)</option></select>
+    </label>
+  </div>
+  <p class="small" id="research-status" role="status">Loading research data…</p>
+  <div class="research-content" id="research-content" hidden>
+    <div class="research-block">
+      <h4 data-en="Survey overview">Survey overview</h4>
+      <dl class="research-stats" id="research-overview"></dl>
+      <p class="small" data-en="This course sample describes the received responses. Public charts use grouped counts and omit individual answers.">This course sample describes the received responses. Public charts use grouped counts and omit individual answers.</p>
+    </div>
+    <div class="research-block">
+      <div class="research-header">
+        <h4 data-en="Questionnaire distributions">Questionnaire distributions</h4>
+        <label class="research-control"><span data-en="Question">Question</span><select id="research-question"></select></label>
+      </div>
+      <p class="research-legend small" id="research-distribution-legend"></p>
+      <div id="research-distribution" class="research-distribution"></div>
+      <details class="research-detail">
+        <summary data-en="Selected categorical relationships">Selected categorical relationships</summary>
+        <p class="small" data-en="Bias-corrected Cramér’s V ranges from 0 to 1. These values describe association in each dataset.">Bias-corrected Cramér’s V ranges from 0 to 1. These values describe association in each dataset.</p>
+        <div id="research-associations"></div>
+      </details>
+    </div>
+    <div class="research-block">
+      <h4 data-en="Data generation and evaluation">Data generation and evaluation</h4>
+      <ol class="research-pipeline" id="research-pipeline"></ol>
+    </div>
+    <div class="research-block">
+      <div class="research-header">
+        <h4 data-en="Experiment archive">Experiment archive</h4>
+        <label class="research-control"><span data-en="Experiment to display">Experiment to display</span>
+          <select id="research-experiment">
+            <option value="survey_informed_v1" data-en="Survey-informed synthetic experiment">Survey-informed synthetic experiment</option>
+            <option value="historical_v2" data-en="Historical synthetic experiment">Historical synthetic experiment</option>
+          </select>
+        </label>
+      </div>
+      <div id="research-experiment-data"></div>
+    </div>
+    <div class="research-block">
+      <h4 data-en="Reproducibility">Reproducibility</h4>
+      <div id="research-reproducibility"></div>
+      <p class="research-links">
+        <a href="https://github.com/Bruce666-ppp/PICO-Pet-AI/blob/main/docs/DATA_PROVENANCE.md"
+           data-en="Data provenance">Data provenance</a>
+        <a href="https://github.com/Bruce666-ppp/PICO-Pet-AI/blob/main/docs/EXPERIMENT_REPRODUCTION.md"
+           data-en="Reproduction commands">Reproduction commands</a>
+        <a href="https://github.com/Bruce666-ppp/PICO-Pet-AI/blob/main/data/survey/survey_distributions.csv"
+           data-en="Public distribution CSV">Public distribution CSV</a>
+      </p>
+    </div>
+  </div>
+</section>

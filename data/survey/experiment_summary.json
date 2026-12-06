@@ -1,0 +1,1365 @@
+{
+  "schema_version": 1,
+  "release_policy": "aggregate_only",
+  "experiment_id": "survey_informed_v1",
+  "status": "completed",
+  "dataset_version": "1.0",
+  "source": "synthetic_survey_informed_v1",
+  "survey_records": 156,
+  "users": 6000,
+  "pairs": 48000,
+  "pet_types": 8,
+  "users_by_split": {
+    "train": 4200,
+    "validation": 900,
+    "test": 900
+  },
+  "pairs_by_split": {
+    "train": 33600,
+    "validation": 7200,
+    "test": 7200
+  },
+  "generation_seed": 2026,
+  "split_seed": 42,
+  "training_seed": 42,
+  "training_config": {
+    "max_epochs": 100,
+    "architecture": [
+      24,
+      64,
+      32,
+      16,
+      1
+    ],
+    "activation": "ReLU",
+    "score_conversion": "sigmoid",
+    "loss": "BCEWithLogitsLoss",
+    "optimizer": "Adam",
+    "learning_rate": 0.002,
+    "weight_decay": 1e-05,
+    "batch_size": 256,
+    "patience": 12,
+    "minimum_improvement": 1e-05
+  },
+  "dataset_sha256": "215c3dbfeed1148bab7f176e8966bb7756f0c172bac2fcc3e1ed1a8e258b6b20",
+  "weights_sha256": "e96d45e956eba3accbaf0e983a40c8e64721255716bf8919a2680822dd715405",
+  "mapping_sha256": "11ce2823dfb4223db79018e6341eae431b61abf56f0ea4d1d58e85384be0bd1e",
+  "catalog_sha256": "0e737d74b46d83101e4105eae20fa61161add7b9065734d29a533293ef126ec4",
+  "metrics": {
+    "model_mse": 0.004243013449013233,
+    "rule_mse": 0.0008535777974006834,
+    "eligible_model_mse": 0.006615789141505957,
+    "eligible_rule_mse": 0.003263813139290982,
+    "eligible_test_rows": 1883,
+    "model_ranking": {
+      "ndcg_at_3": 0.9895837676090259,
+      "rankable_users": 446
+    },
+    "rule_ranking": {
+      "ndcg_at_3": 0.9921872766545754,
+      "rankable_users": 446
+    },
+    "best_epoch": 67,
+    "epochs_completed": 79,
+    "test_rows": 7200
+  },
+  "loss": [
+    {
+      "epoch": 1,
+      "train_bce": 0.4671883833679286,
+      "val_bce": 0.3646301329135895
+    },
+    {
+      "epoch": 2,
+      "train_bce": 0.32330095135804376,
+      "val_bce": 0.2596977651119232
+    },
+    {
+      "epoch": 3,
+      "train_bce": 0.2613292448222637,
+      "val_bce": 0.2434523105621338
+    },
+    {
+      "epoch": 4,
+      "train_bce": 0.23540088353735028,
+      "val_bce": 0.21934838593006134
+    },
+    {
+      "epoch": 5,
+      "train_bce": 0.21919433761275176,
+      "val_bce": 0.22867965698242188
+    },
+    {
+      "epoch": 6,
+      "train_bce": 0.20549698264309854,
+      "val_bce": 0.19179131090641022
+    },
+    {
+      "epoch": 7,
+      "train_bce": 0.1947203462548328,
+      "val_bce": 0.1843118965625763
+    },
+    {
+      "epoch": 8,
+      "train_bce": 0.18834272433410992,
+      "val_bce": 0.18367032706737518
+    },
+    {
+      "epoch": 9,
+      "train_bce": 0.18410174164808157,
+      "val_bce": 0.18004706501960754
+    },
+    {
+      "epoch": 10,
+      "train_bce": 0.17917307545289848,
+      "val_bce": 0.16903357207775116
+    },
+    {
+      "epoch": 11,
+      "train_bce": 0.173690305006775,
+      "val_bce": 0.16656170785427094
+    },
+    {
+      "epoch": 12,
+      "train_bce": 0.17453440487610572,
+      "val_bce": 0.1633254438638687
+    },
+    {
+      "epoch": 13,
+      "train_bce": 0.1672781760042364,
+      "val_bce": 0.15893512964248657
+    },
+    {
+      "epoch": 14,
+      "train_bce": 0.16468282371307863,
+      "val_bce": 0.15644846856594086
+    },
+    {
+      "epoch": 15,
+      "train_bce": 0.1637062325396321,
+      "val_bce": 0.15989747643470764
+    },
+    {
+      "epoch": 16,
+      "train_bce": 0.16016127953700948,
+      "val_bce": 0.1617036610841751
+    },
+    {
+      "epoch": 17,
+      "train_bce": 0.15863475395422993,
+      "val_bce": 0.15968026220798492
+    },
+    {
+      "epoch": 18,
+      "train_bce": 0.1578662247030121,
+      "val_bce": 0.15369200706481934
+    },
+    {
+      "epoch": 19,
+      "train_bce": 0.15697713512362857,
+      "val_bce": 0.15384870767593384
+    },
+    {
+      "epoch": 20,
+      "train_bce": 0.15469489269184344,
+      "val_bce": 0.14826351404190063
+    },
+    {
+      "epoch": 21,
+      "train_bce": 0.1548684841078339,
+      "val_bce": 0.1492999792098999
+    },
+    {
+      "epoch": 22,
+      "train_bce": 0.15427640097385104,
+      "val_bce": 0.1439976692199707
+    },
+    {
+      "epoch": 23,
+      "train_bce": 0.1541505768104936,
+      "val_bce": 0.14570900797843933
+    },
+    {
+      "epoch": 24,
+      "train_bce": 0.15246073325926607,
+      "val_bce": 0.1483774185180664
+    },
+    {
+      "epoch": 25,
+      "train_bce": 0.1484793323007497,
+      "val_bce": 0.1482398360967636
+    },
+    {
+      "epoch": 26,
+      "train_bce": 0.1520050081678412,
+      "val_bce": 0.14251428842544556
+    },
+    {
+      "epoch": 27,
+      "train_bce": 0.14975695170913683,
+      "val_bce": 0.14563123881816864
+    },
+    {
+      "epoch": 28,
+      "train_bce": 0.15294110408109246,
+      "val_bce": 0.14213253557682037
+    },
+    {
+      "epoch": 29,
+      "train_bce": 0.15003699899622888,
+      "val_bce": 0.14495888352394104
+    },
+    {
+      "epoch": 30,
+      "train_bce": 0.14654276790944012,
+      "val_bce": 0.1410405933856964
+    },
+    {
+      "epoch": 31,
+      "train_bce": 0.14714799731066733,
+      "val_bce": 0.1404971033334732
+    },
+    {
+      "epoch": 32,
+      "train_bce": 0.1481261191268762,
+      "val_bce": 0.14112447202205658
+    },
+    {
+      "epoch": 33,
+      "train_bce": 0.14532513244811332,
+      "val_bce": 0.14661341905593872
+    },
+    {
+      "epoch": 34,
+      "train_bce": 0.14798892882059922,
+      "val_bce": 0.14355944097042084
+    },
+    {
+      "epoch": 35,
+      "train_bce": 0.1451663619302439,
+      "val_bce": 0.14190125465393066
+    },
+    {
+      "epoch": 36,
+      "train_bce": 0.14541964362742324,
+      "val_bce": 0.14171767234802246
+    },
+    {
+      "epoch": 37,
+      "train_bce": 0.1463480693937251,
+      "val_bce": 0.14065974950790405
+    },
+    {
+      "epoch": 38,
+      "train_bce": 0.14622097005220977,
+      "val_bce": 0.14032724499702454
+    },
+    {
+      "epoch": 39,
+      "train_bce": 0.14535027392434352,
+      "val_bce": 0.14919425547122955
+    },
+    {
+      "epoch": 40,
+      "train_bce": 0.14488072783658,
+      "val_bce": 0.13514409959316254
+    },
+    {
+      "epoch": 41,
+      "train_bce": 0.14520988968962972,
+      "val_bce": 0.1391853392124176
+    },
+    {
+      "epoch": 42,
+      "train_bce": 0.1456422307387446,
+      "val_bce": 0.13880234956741333
+    },
+    {
+      "epoch": 43,
+      "train_bce": 0.14223907532339747,
+      "val_bce": 0.13655759394168854
+    },
+    {
+      "epoch": 44,
+      "train_bce": 0.14420809280691724,
+      "val_bce": 0.14159446954727173
+    },
+    {
+      "epoch": 45,
+      "train_bce": 0.14417412002204041,
+      "val_bce": 0.1361052393913269
+    },
+    {
+      "epoch": 46,
+      "train_bce": 0.14256313894734238,
+      "val_bce": 0.13836702704429626
+    },
+    {
+      "epoch": 47,
+      "train_bce": 0.1446027671071616,
+      "val_bce": 0.14283595979213715
+    },
+    {
+      "epoch": 48,
+      "train_bce": 0.14322270018359026,
+      "val_bce": 0.13754674792289734
+    },
+    {
+      "epoch": 49,
+      "train_bce": 0.14214797148650343,
+      "val_bce": 0.13575349748134613
+    },
+    {
+      "epoch": 50,
+      "train_bce": 0.14041492184906296,
+      "val_bce": 0.1372561752796173
+    },
+    {
+      "epoch": 51,
+      "train_bce": 0.14204189271637888,
+      "val_bce": 0.13726353645324707
+    },
+    {
+      "epoch": 52,
+      "train_bce": 0.14088902041090257,
+      "val_bce": 0.13488291203975677
+    },
+    {
+      "epoch": 53,
+      "train_bce": 0.1432619857404268,
+      "val_bce": 0.13684847950935364
+    },
+    {
+      "epoch": 54,
+      "train_bce": 0.14093366671692242,
+      "val_bce": 0.13240087032318115
+    },
+    {
+      "epoch": 55,
+      "train_bce": 0.139922094333804,
+      "val_bce": 0.1289217472076416
+    },
+    {
+      "epoch": 56,
+      "train_bce": 0.1388848080215129,
+      "val_bce": 0.13106662034988403
+    },
+    {
+      "epoch": 57,
+      "train_bce": 0.13901930358825307,
+      "val_bce": 0.13457123935222626
+    },
+    {
+      "epoch": 58,
+      "train_bce": 0.14289375919510017,
+      "val_bce": 0.13221493363380432
+    },
+    {
+      "epoch": 59,
+      "train_bce": 0.1374586597649437,
+      "val_bce": 0.13249506056308746
+    },
+    {
+      "epoch": 60,
+      "train_bce": 0.13786072013053027,
+      "val_bce": 0.12799836695194244
+    },
+    {
+      "epoch": 61,
+      "train_bce": 0.13872020590034398,
+      "val_bce": 0.13777180016040802
+    },
+    {
+      "epoch": 62,
+      "train_bce": 0.13974788361652332,
+      "val_bce": 0.1321578174829483
+    },
+    {
+      "epoch": 63,
+      "train_bce": 0.13802184192745975,
+      "val_bce": 0.12969236075878143
+    },
+    {
+      "epoch": 64,
+      "train_bce": 0.1399062153403506,
+      "val_bce": 0.12987567484378815
+    },
+    {
+      "epoch": 65,
+      "train_bce": 0.13807860101488503,
+      "val_bce": 0.1317174732685089
+    },
+    {
+      "epoch": 66,
+      "train_bce": 0.13918171845602267,
+      "val_bce": 0.13216222822666168
+    },
+    {
+      "epoch": 67,
+      "train_bce": 0.1380613681606271,
+      "val_bce": 0.12706218659877777
+    },
+    {
+      "epoch": 68,
+      "train_bce": 0.13739395514130592,
+      "val_bce": 0.1289629489183426
+    },
+    {
+      "epoch": 69,
+      "train_bce": 0.138699324858008,
+      "val_bce": 0.13416767120361328
+    },
+    {
+      "epoch": 70,
+      "train_bce": 0.14100545977778506,
+      "val_bce": 0.12763568758964539
+    },
+    {
+      "epoch": 71,
+      "train_bce": 0.13895041535072256,
+      "val_bce": 0.13037551939487457
+    },
+    {
+      "epoch": 72,
+      "train_bce": 0.13914569314907899,
+      "val_bce": 0.13285598158836365
+    },
+    {
+      "epoch": 73,
+      "train_bce": 0.13791020666107986,
+      "val_bce": 0.1274517923593521
+    },
+    {
+      "epoch": 74,
+      "train_bce": 0.13786749654647076,
+      "val_bce": 0.13865600526332855
+    },
+    {
+      "epoch": 75,
+      "train_bce": 0.1376691363526113,
+      "val_bce": 0.12784066796302795
+    },
+    {
+      "epoch": 76,
+      "train_bce": 0.13747179508209229,
+      "val_bce": 0.12714681029319763
+    },
+    {
+      "epoch": 77,
+      "train_bce": 0.1413210817810261,
+      "val_bce": 0.13343001902103424
+    },
+    {
+      "epoch": 78,
+      "train_bce": 0.14129976911300962,
+      "val_bce": 0.1292116343975067
+    },
+    {
+      "epoch": 79,
+      "train_bce": 0.138274951809735,
+      "val_bce": 0.1279342919588089
+    }
+  ],
+  "prediction_bins": [
+    {
+      "bin": 4,
+      "count": 41,
+      "mean_reference": 0.469106,
+      "mean_prediction": 0.424259
+    },
+    {
+      "bin": 5,
+      "count": 189,
+      "mean_reference": 0.562079,
+      "mean_prediction": 0.52468
+    },
+    {
+      "bin": 6,
+      "count": 332,
+      "mean_reference": 0.650247,
+      "mean_prediction": 0.619129
+    },
+    {
+      "bin": 7,
+      "count": 469,
+      "mean_reference": 0.751894,
+      "mean_prediction": 0.722303
+    },
+    {
+      "bin": 8,
+      "count": 450,
+      "mean_reference": 0.848835,
+      "mean_prediction": 0.820334
+    },
+    {
+      "bin": 9,
+      "count": 398,
+      "mean_reference": 0.947475,
+      "mean_prediction": 0.894431
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "standard",
+      "name_en": "Standard care profile",
+      "name_zh": "标准照护条件",
+      "eligible": 5,
+      "status": "REAL_PET_RECOMMENDATION",
+      "top_pet": "hamster",
+      "virtual_fallback": false
+    },
+    {
+      "id": "limited_time",
+      "name_en": "Limited daily care time",
+      "name_zh": "每日照护时间有限",
+      "eligible": 0,
+      "status": "NO_ELIGIBLE_PET",
+      "top_pet": null,
+      "virtual_fallback": true
+    },
+    {
+      "id": "housing_restricted",
+      "name_en": "Housing restricts pets",
+      "name_zh": "居所不允许养宠物",
+      "eligible": 0,
+      "status": "NO_ELIGIBLE_PET",
+      "top_pet": null,
+      "virtual_fallback": true
+    },
+    {
+      "id": "unknown_allergen",
+      "name_en": "Uncertain allergy",
+      "name_zh": "过敏原不确定",
+      "eligible": 1,
+      "status": "REAL_PET_RECOMMENDATION",
+      "top_pet": "aquarium",
+      "virtual_fallback": false
+    },
+    {
+      "id": "well_resourced",
+      "name_en": "High care resources",
+      "name_zh": "照护资源充足",
+      "eligible": 7,
+      "status": "REAL_PET_RECOMMENDATION",
+      "top_pet": "cat",
+      "virtual_fallback": false
+    }
+  ],
+  "eligibility_by_pet": [
+    {
+      "id": "cat",
+      "name_en": "Cat",
+      "name_zh": "猫",
+      "eligible": 1589
+    },
+    {
+      "id": "small_dog",
+      "name_en": "Dog",
+      "name_zh": "狗",
+      "eligible": 833
+    },
+    {
+      "id": "rabbit",
+      "name_en": "Rabbit",
+      "name_zh": "兔子",
+      "eligible": 1777
+    },
+    {
+      "id": "hamster",
+      "name_en": "Hamster",
+      "name_zh": "仓鼠",
+      "eligible": 3059
+    },
+    {
+      "id": "hedgehog",
+      "name_en": "Hedgehog",
+      "name_zh": "刺猬",
+      "eligible": 869
+    },
+    {
+      "id": "leopard_gecko",
+      "name_en": "Leopard gecko",
+      "name_zh": "豹纹守宫",
+      "eligible": 243
+    },
+    {
+      "id": "budgie",
+      "name_en": "Budgerigar",
+      "name_zh": "虎皮鹦鹉",
+      "eligible": 527
+    },
+    {
+      "id": "aquarium",
+      "name_en": "Ornamental fish",
+      "name_zh": "观赏鱼",
+      "eligible": 3500
+    }
+  ],
+  "validation": {
+    "total_variation_by_question": {
+      "Q1": 0.019718,
+      "Q2": 0.006974,
+      "Q3": 0.008808,
+      "Q4": 0.00759,
+      "Q5": 0.011397,
+      "Q6": 0.015064,
+      "Q7": 0.005269,
+      "Q8": 0.011859,
+      "Q9": 0.008974,
+      "Q10": 0.00809,
+      "Q11": 0.005615,
+      "Q12": 0.013462,
+      "Q13": 0.01141,
+      "Q14": 0.001321,
+      "Q15": 0.001923
+    },
+    "observed_associations": [
+      {
+        "x": "Q3",
+        "y": "Q1",
+        "n": 156,
+        "cramers_v": 0.2489
+      },
+      {
+        "x": "Q2",
+        "y": "Q12",
+        "n": 156,
+        "cramers_v": 0.0782
+      },
+      {
+        "x": "Q8",
+        "y": "Q7",
+        "n": 156,
+        "cramers_v": 0.0
+      },
+      {
+        "x": "Q4",
+        "y": "Q10",
+        "n": 156,
+        "cramers_v": 0.1626
+      },
+      {
+        "x": "Q1",
+        "y": "Q9",
+        "n": 156,
+        "cramers_v": 0.0
+      }
+    ],
+    "synthetic_associations": [
+      {
+        "x": "Q3",
+        "y": "Q1",
+        "n": 6000,
+        "cramers_v": 0.0549
+      },
+      {
+        "x": "Q2",
+        "y": "Q12",
+        "n": 6000,
+        "cramers_v": 0.0999
+      },
+      {
+        "x": "Q8",
+        "y": "Q7",
+        "n": 6000,
+        "cramers_v": 0.0847
+      },
+      {
+        "x": "Q4",
+        "y": "Q10",
+        "n": 6000,
+        "cramers_v": 0.1311
+      },
+      {
+        "x": "Q1",
+        "y": "Q9",
+        "n": 6000,
+        "cramers_v": 0.0587
+      }
+    ],
+    "validation_errors": 0,
+    "rejected_draws": {},
+    "duplicate_profiles": 0,
+    "cross_split_duplicates": 0
+  },
+  "distribution_comparison": [
+    {
+      "question": "Q1",
+      "code": "1",
+      "unit": "m²",
+      "label_en": "Under 3",
+      "label_zh": "不足3平方米",
+      "observed_count": 0,
+      "observed_pct": 0.0,
+      "synthetic_count": 0,
+      "synthetic_pct": 0.0,
+      "difference_pp": 0.0
+    },
+    {
+      "question": "Q1",
+      "code": "6",
+      "unit": "m²",
+      "label_en": "12 to under 15",
+      "label_zh": "12至不足15平方米",
+      "observed_count": 10,
+      "observed_pct": 6.4103,
+      "synthetic_count": 359,
+      "synthetic_pct": 5.9833,
+      "difference_pp": -0.427
+    },
+    {
+      "question": "Q1",
+      "code": "7",
+      "unit": "m²",
+      "label_en": "15 to under 30",
+      "label_zh": "15至不足30平方米",
+      "observed_count": 26,
+      "observed_pct": 16.6667,
+      "synthetic_count": 1031,
+      "synthetic_pct": 17.1833,
+      "difference_pp": 0.5166
+    },
+    {
+      "question": "Q1",
+      "code": "8",
+      "unit": "m²",
+      "label_en": "30 or more",
+      "label_zh": "30平方米及以上",
+      "observed_count": 109,
+      "observed_pct": 69.8718,
+      "synthetic_count": 4264,
+      "synthetic_pct": 71.0667,
+      "difference_pp": 1.1949
+    },
+    {
+      "question": "Q1",
+      "code": "pooled",
+      "unit": "m²",
+      "label_en": "Small categories combined",
+      "label_zh": "小样本类别合并",
+      "observed_count": 11,
+      "observed_pct": 7.0513,
+      "synthetic_count": 346,
+      "synthetic_pct": 5.7667,
+      "difference_pp": -1.2846
+    },
+    {
+      "question": "Q2",
+      "code": "1",
+      "unit": "hours/day",
+      "label_en": "Under 1",
+      "label_zh": "不足1小时",
+      "observed_count": 20,
+      "observed_pct": 12.8205,
+      "synthetic_count": 756,
+      "synthetic_pct": 12.6,
+      "difference_pp": -0.2205
+    },
+    {
+      "question": "Q2",
+      "code": "2",
+      "unit": "hours/day",
+      "label_en": "1 to under 1.5",
+      "label_zh": "1至不足1.5小时",
+      "observed_count": 20,
+      "observed_pct": 12.8205,
+      "synthetic_count": 757,
+      "synthetic_pct": 12.6167,
+      "difference_pp": -0.2038
+    },
+    {
+      "question": "Q2",
+      "code": "4",
+      "unit": "hours/day",
+      "label_en": "2 to under 3",
+      "label_zh": "2至不足3小时",
+      "observed_count": 40,
+      "observed_pct": 25.641,
+      "synthetic_count": 1567,
+      "synthetic_pct": 26.1167,
+      "difference_pp": 0.4757
+    },
+    {
+      "question": "Q2",
+      "code": "5",
+      "unit": "hours/day",
+      "label_en": "3 to under 5",
+      "label_zh": "3至不足5小时",
+      "observed_count": 55,
+      "observed_pct": 35.2564,
+      "synthetic_count": 2099,
+      "synthetic_pct": 34.9833,
+      "difference_pp": -0.2731
+    },
+    {
+      "question": "Q2",
+      "code": "pooled",
+      "unit": "hours/day",
+      "label_en": "Small categories combined",
+      "label_zh": "小样本类别合并",
+      "observed_count": 21,
+      "observed_pct": 13.4615,
+      "synthetic_count": 821,
+      "synthetic_pct": 13.6833,
+      "difference_pp": 0.2218
+    },
+    {
+      "question": "Q3",
+      "code": "8",
+      "unit": "HKD/month",
+      "label_en": "900 to under 1500",
+      "label_zh": "900至不足1500港币",
+      "observed_count": 40,
+      "observed_pct": 25.641,
+      "synthetic_count": 1558,
+      "synthetic_pct": 25.9667,
+      "difference_pp": 0.3257
+    },
+    {
+      "question": "Q3",
+      "code": "9",
+      "unit": "HKD/month",
+      "label_en": "1500 or more",
+      "label_zh": "1500港币及以上",
+      "observed_count": 78,
+      "observed_pct": 50.0,
+      "synthetic_count": 2985,
+      "synthetic_pct": 49.75,
+      "difference_pp": -0.25
+    },
+    {
+      "question": "Q3",
+      "code": "pooled",
+      "unit": "HKD/month",
+      "label_en": "Small categories combined",
+      "label_zh": "小样本类别合并",
+      "observed_count": 38,
+      "observed_pct": 24.359,
+      "synthetic_count": 1457,
+      "synthetic_pct": 24.2833,
+      "difference_pp": -0.0757
+    },
+    {
+      "question": "Q4",
+      "code": "2",
+      "unit": "years",
+      "label_en": "3 to under 6",
+      "label_zh": "3至不足6年",
+      "observed_count": 14,
+      "observed_pct": 8.9744,
+      "synthetic_count": 524,
+      "synthetic_pct": 8.7333,
+      "difference_pp": -0.2411
+    },
+    {
+      "question": "Q4",
+      "code": "3",
+      "unit": "years",
+      "label_en": "6 to under 10",
+      "label_zh": "6至不足10年",
+      "observed_count": 12,
+      "observed_pct": 7.6923,
+      "synthetic_count": 474,
+      "synthetic_pct": 7.9,
+      "difference_pp": 0.2077
+    },
+    {
+      "question": "Q4",
+      "code": "5",
+      "unit": "years",
+      "label_en": "12 to under 15",
+      "label_zh": "12至不足15年",
+      "observed_count": 21,
+      "observed_pct": 13.4615,
+      "synthetic_count": 796,
+      "synthetic_pct": 13.2667,
+      "difference_pp": -0.1948
+    },
+    {
+      "question": "Q4",
+      "code": "6",
+      "unit": "years",
+      "label_en": "15 or more",
+      "label_zh": "15年及以上",
+      "observed_count": 96,
+      "observed_pct": 61.5385,
+      "synthetic_count": 3712,
+      "synthetic_pct": 61.8667,
+      "difference_pp": 0.3282
+    },
+    {
+      "question": "Q4",
+      "code": "pooled",
+      "unit": "years",
+      "label_en": "Small categories combined",
+      "label_zh": "小样本类别合并",
+      "observed_count": 13,
+      "observed_pct": 8.3333,
+      "synthetic_count": 494,
+      "synthetic_pct": 8.2333,
+      "difference_pp": -0.1
+    },
+    {
+      "question": "Q5",
+      "code": "1",
+      "unit": "level",
+      "label_en": "Very quiet",
+      "label_zh": "非常安静",
+      "observed_count": 27,
+      "observed_pct": 17.3077,
+      "synthetic_count": 1054,
+      "synthetic_pct": 17.5667,
+      "difference_pp": 0.259
+    },
+    {
+      "question": "Q5",
+      "code": "2",
+      "unit": "level",
+      "label_en": "Occasionally active",
+      "label_zh": "偶尔活跃",
+      "observed_count": 35,
+      "observed_pct": 22.4359,
+      "synthetic_count": 1399,
+      "synthetic_pct": 23.3167,
+      "difference_pp": 0.8808
+    },
+    {
+      "question": "Q5",
+      "code": "3",
+      "unit": "level",
+      "label_en": "Moderate",
+      "label_zh": "适中",
+      "observed_count": 29,
+      "observed_pct": 18.5897,
+      "synthetic_count": 1088,
+      "synthetic_pct": 18.1333,
+      "difference_pp": -0.4564
+    },
+    {
+      "question": "Q5",
+      "code": "4",
+      "unit": "level",
+      "label_en": "Active",
+      "label_zh": "活跃",
+      "observed_count": 30,
+      "observed_pct": 19.2308,
+      "synthetic_count": 1127,
+      "synthetic_pct": 18.7833,
+      "difference_pp": -0.4475
+    },
+    {
+      "question": "Q5",
+      "code": "5",
+      "unit": "level",
+      "label_en": "Very active",
+      "label_zh": "非常活跃",
+      "observed_count": 35,
+      "observed_pct": 22.4359,
+      "synthetic_count": 1332,
+      "synthetic_pct": 22.2,
+      "difference_pp": -0.2359
+    },
+    {
+      "question": "Q6",
+      "code": "1",
+      "unit": "level",
+      "label_en": "Very low",
+      "label_zh": "非常低",
+      "observed_count": 30,
+      "observed_pct": 19.2308,
+      "synthetic_count": 1166,
+      "synthetic_pct": 19.4333,
+      "difference_pp": 0.2025
+    },
+    {
+      "question": "Q6",
+      "code": "2",
+      "unit": "level",
+      "label_en": "Low",
+      "label_zh": "较低",
+      "observed_count": 20,
+      "observed_pct": 12.8205,
+      "synthetic_count": 805,
+      "synthetic_pct": 13.4167,
+      "difference_pp": 0.5962
+    },
+    {
+      "question": "Q6",
+      "code": "3",
+      "unit": "level",
+      "label_en": "Moderate",
+      "label_zh": "适中",
+      "observed_count": 25,
+      "observed_pct": 16.0256,
+      "synthetic_count": 1004,
+      "synthetic_pct": 16.7333,
+      "difference_pp": 0.7077
+    },
+    {
+      "question": "Q6",
+      "code": "4",
+      "unit": "level",
+      "label_en": "High",
+      "label_zh": "较高",
+      "observed_count": 42,
+      "observed_pct": 26.9231,
+      "synthetic_count": 1606,
+      "synthetic_pct": 26.7667,
+      "difference_pp": -0.1564
+    },
+    {
+      "question": "Q6",
+      "code": "5",
+      "unit": "level",
+      "label_en": "Very high",
+      "label_zh": "非常高",
+      "observed_count": 39,
+      "observed_pct": 25.0,
+      "synthetic_count": 1419,
+      "synthetic_pct": 23.65,
+      "difference_pp": -1.35
+    },
+    {
+      "question": "Q7",
+      "code": "1",
+      "unit": "level",
+      "label_en": "Very low",
+      "label_zh": "非常低",
+      "observed_count": 31,
+      "observed_pct": 19.8718,
+      "synthetic_count": 1198,
+      "synthetic_pct": 19.9667,
+      "difference_pp": 0.0949
+    },
+    {
+      "question": "Q7",
+      "code": "2",
+      "unit": "level",
+      "label_en": "Low",
+      "label_zh": "较低",
+      "observed_count": 22,
+      "observed_pct": 14.1026,
+      "synthetic_count": 832,
+      "synthetic_pct": 13.8667,
+      "difference_pp": -0.2359
+    },
+    {
+      "question": "Q7",
+      "code": "3",
+      "unit": "level",
+      "label_en": "Moderate",
+      "label_zh": "适中",
+      "observed_count": 39,
+      "observed_pct": 25.0,
+      "synthetic_count": 1487,
+      "synthetic_pct": 24.7833,
+      "difference_pp": -0.2167
+    },
+    {
+      "question": "Q7",
+      "code": "4",
+      "unit": "level",
+      "label_en": "High",
+      "label_zh": "较高",
+      "observed_count": 24,
+      "observed_pct": 15.3846,
+      "synthetic_count": 949,
+      "synthetic_pct": 15.8167,
+      "difference_pp": 0.4321
+    },
+    {
+      "question": "Q7",
+      "code": "5",
+      "unit": "level",
+      "label_en": "Very high",
+      "label_zh": "非常高",
+      "observed_count": 40,
+      "observed_pct": 25.641,
+      "synthetic_count": 1534,
+      "synthetic_pct": 25.5667,
+      "difference_pp": -0.0743
+    },
+    {
+      "question": "Q8",
+      "code": "1",
+      "unit": "level",
+      "label_en": "None",
+      "label_zh": "无经验",
+      "observed_count": 56,
+      "observed_pct": 35.8974,
+      "synthetic_count": 2225,
+      "synthetic_pct": 37.0833,
+      "difference_pp": 1.1859
+    },
+    {
+      "question": "Q8",
+      "code": "2",
+      "unit": "level",
+      "label_en": "Some experience",
+      "label_zh": "有一定经验",
+      "observed_count": 52,
+      "observed_pct": 33.3333,
+      "synthetic_count": 1997,
+      "synthetic_pct": 33.2833,
+      "difference_pp": -0.05
+    },
+    {
+      "question": "Q8",
+      "code": "3",
+      "unit": "level",
+      "label_en": "Experienced",
+      "label_zh": "经验丰富",
+      "observed_count": 48,
+      "observed_pct": 30.7692,
+      "synthetic_count": 1778,
+      "synthetic_pct": 29.6333,
+      "difference_pp": -1.1359
+    },
+    {
+      "question": "Q9",
+      "code": "pooled",
+      "unit": "boolean",
+      "label_en": "Small categories combined",
+      "label_zh": "小样本类别合并",
+      "observed_count": 156,
+      "observed_pct": 100.0,
+      "synthetic_count": 6000,
+      "synthetic_pct": 100.0,
+      "difference_pp": 0.0
+    },
+    {
+      "question": "Q10",
+      "code": "1",
+      "unit": "boolean",
+      "label_en": "Yes",
+      "label_zh": "是",
+      "observed_count": 144,
+      "observed_pct": 92.3077,
+      "synthetic_count": 5587,
+      "synthetic_pct": 93.1167,
+      "difference_pp": 0.809
+    },
+    {
+      "question": "Q10",
+      "code": "2",
+      "unit": "boolean",
+      "label_en": "No",
+      "label_zh": "否",
+      "observed_count": 12,
+      "observed_pct": 7.6923,
+      "synthetic_count": 413,
+      "synthetic_pct": 6.8833,
+      "difference_pp": -0.809
+    },
+    {
+      "question": "Q11",
+      "code": "0",
+      "unit": "checkbox",
+      "label_en": "No known allergy",
+      "label_zh": "无已知动物相关过敏",
+      "observed_count": 135,
+      "observed_pct": 86.5385,
+      "synthetic_count": 5226,
+      "synthetic_pct": 87.1,
+      "difference_pp": 0.5615
+    },
+    {
+      "question": "Q11",
+      "code": "1",
+      "unit": "checkbox",
+      "label_en": "Allergy reported or unsure",
+      "label_zh": "报告过敏或不确定",
+      "observed_count": 21,
+      "observed_pct": 13.4615,
+      "synthetic_count": 774,
+      "synthetic_pct": 12.9,
+      "difference_pp": -0.5615
+    },
+    {
+      "question": "Q12",
+      "code": "1",
+      "unit": "hours",
+      "label_en": "Under 4",
+      "label_zh": "0至不足4小时",
+      "observed_count": 25,
+      "observed_pct": 16.0256,
+      "synthetic_count": 926,
+      "synthetic_pct": 15.4333,
+      "difference_pp": -0.5923
+    },
+    {
+      "question": "Q12",
+      "code": "2",
+      "unit": "hours",
+      "label_en": "4 to under 8",
+      "label_zh": "4至不足8小时",
+      "observed_count": 65,
+      "observed_pct": 41.6667,
+      "synthetic_count": 2566,
+      "synthetic_pct": 42.7667,
+      "difference_pp": 1.1
+    },
+    {
+      "question": "Q12",
+      "code": "3",
+      "unit": "hours",
+      "label_en": "8 to under 10",
+      "label_zh": "8至不足10小时",
+      "observed_count": 33,
+      "observed_pct": 21.1538,
+      "synthetic_count": 1224,
+      "synthetic_pct": 20.4,
+      "difference_pp": -0.7538
+    },
+    {
+      "question": "Q12",
+      "code": "4",
+      "unit": "hours",
+      "label_en": "10 to under 12",
+      "label_zh": "10至不足12小时",
+      "observed_count": 20,
+      "observed_pct": 12.8205,
+      "synthetic_count": 773,
+      "synthetic_pct": 12.8833,
+      "difference_pp": 0.0628
+    },
+    {
+      "question": "Q12",
+      "code": "5",
+      "unit": "hours",
+      "label_en": "12–16",
+      "label_zh": "12至16小时",
+      "observed_count": 13,
+      "observed_pct": 8.3333,
+      "synthetic_count": 511,
+      "synthetic_pct": 8.5167,
+      "difference_pp": 0.1834
+    },
+    {
+      "question": "Q13",
+      "code": "1",
+      "unit": "nights/month",
+      "label_en": "0",
+      "label_zh": "0晚",
+      "observed_count": 20,
+      "observed_pct": 12.8205,
+      "synthetic_count": 761,
+      "synthetic_pct": 12.6833,
+      "difference_pp": -0.1372
+    },
+    {
+      "question": "Q13",
+      "code": "2",
+      "unit": "nights/month",
+      "label_en": "1–2",
+      "label_zh": "1至2晚",
+      "observed_count": 38,
+      "observed_pct": 24.359,
+      "synthetic_count": 1530,
+      "synthetic_pct": 25.5,
+      "difference_pp": 1.141
+    },
+    {
+      "question": "Q13",
+      "code": "3",
+      "unit": "nights/month",
+      "label_en": "3–5",
+      "label_zh": "3至5晚",
+      "observed_count": 55,
+      "observed_pct": 35.2564,
+      "synthetic_count": 2074,
+      "synthetic_pct": 34.5667,
+      "difference_pp": -0.6897
+    },
+    {
+      "question": "Q13",
+      "code": "4",
+      "unit": "nights/month",
+      "label_en": "6–10",
+      "label_zh": "6至10晚",
+      "observed_count": 43,
+      "observed_pct": 27.5641,
+      "synthetic_count": 1635,
+      "synthetic_pct": 27.25,
+      "difference_pp": -0.3141
+    },
+    {
+      "question": "Q13",
+      "code": "5",
+      "unit": "nights/month",
+      "label_en": "11–20",
+      "label_zh": "11至20晚",
+      "observed_count": 0,
+      "observed_pct": 0.0,
+      "synthetic_count": 0,
+      "synthetic_pct": 0.0,
+      "difference_pp": 0.0
+    },
+    {
+      "question": "Q13",
+      "code": "6",
+      "unit": "nights/month",
+      "label_en": "21–30",
+      "label_zh": "21至30晚",
+      "observed_count": 0,
+      "observed_pct": 0.0,
+      "synthetic_count": 0,
+      "synthetic_pct": 0.0,
+      "difference_pp": 0.0
+    },
+    {
+      "question": "Q14",
+      "code": "1",
+      "unit": "boolean",
+      "label_en": "Yes",
+      "label_zh": "是",
+      "observed_count": 67,
+      "observed_pct": 42.9487,
+      "synthetic_count": 2569,
+      "synthetic_pct": 42.8167,
+      "difference_pp": -0.132
+    },
+    {
+      "question": "Q14",
+      "code": "2",
+      "unit": "boolean",
+      "label_en": "No",
+      "label_zh": "否",
+      "observed_count": 89,
+      "observed_pct": 57.0513,
+      "synthetic_count": 3431,
+      "synthetic_pct": 57.1833,
+      "difference_pp": 0.132
+    },
+    {
+      "question": "Q15",
+      "code": "1",
+      "unit": "boolean",
+      "label_en": "Yes",
+      "label_zh": "是",
+      "observed_count": 38,
+      "observed_pct": 24.359,
+      "synthetic_count": 1450,
+      "synthetic_pct": 24.1667,
+      "difference_pp": -0.1923
+    },
+    {
+      "question": "Q15",
+      "code": "2",
+      "unit": "boolean",
+      "label_en": "No",
+      "label_zh": "否",
+      "observed_count": 118,
+      "observed_pct": 75.641,
+      "synthetic_count": 4550,
+      "synthetic_pct": 75.8333,
+      "difference_pp": 0.1923
+    }
+  ],
+  "generation_method": "Empirical marginals with smoothed one-parent categorical conditionals",
+  "software": {
+    "python": "3.12.10",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.5.5"
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "release_policy": "aggregate_only",
+  "records_received": 156,
+  "records_accepted": 156,
+  "dimensions": 15,
+  "mapping_version": "wjx-exPZmnU-v1",
+  "minimum_public_count": 10,
+  "questions": [
+    {
+      "id": "Q1",
+      "feature": "space",
+      "title_en": "Available activity space",
+      "title_zh": "可提供的活动空间",
+      "unit": "m²",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Under 3",
+          "label_zh": "不足3平方米",
+          "codes": [
+            1
+          ],
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "code": 6,
+          "label_en": "12 to under 15",
+          "label_zh": "12至不足15平方米",
+          "codes": [
+            6
+          ],
+          "count": 10,
+          "pct": 6.4103
+        },
+        {
+          "code": 7,
+          "label_en": "15 to under 30",
+          "label_zh": "15至不足30平方米",
+          "codes": [
+            7
+          ],
+          "count": 26,
+          "pct": 16.6667
+        },
+        {
+          "code": 8,
+          "label_en": "30 or more",
+          "label_zh": "30平方米及以上",
+          "codes": [
+            8
+          ],
+          "count": 109,
+          "pct": 69.8718
+        },
+        {
+          "code": "pooled",
+          "codes": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "label_en": "Small categories combined",
+          "label_zh": "小样本类别合并",
+          "count": 11,
+          "pct": 7.0513
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "feature": "time",
+      "title_en": "Daily pet-care time",
+      "title_zh": "每日照护时间",
+      "unit": "hours/day",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Under 1",
+          "label_zh": "不足1小时",
+          "codes": [
+            1
+          ],
+          "count": 20,
+          "pct": 12.8205
+        },
+        {
+          "code": 2,
+          "label_en": "1 to under 1.5",
+          "label_zh": "1至不足1.5小时",
+          "codes": [
+            2
+          ],
+          "count": 20,
+          "pct": 12.8205
+        },
+        {
+          "code": 4,
+          "label_en": "2 to under 3",
+          "label_zh": "2至不足3小时",
+          "codes": [
+            4
+          ],
+          "count": 40,
+          "pct": 25.641
+        },
+        {
+          "code": 5,
+          "label_en": "3 to under 5",
+          "label_zh": "3至不足5小时",
+          "codes": [
+            5
+          ],
+          "count": 55,
+          "pct": 35.2564
+        },
+        {
+          "code": "pooled",
+          "codes": [
+            3,
+            6
+          ],
+          "label_en": "Small categories combined",
+          "label_zh": "小样本类别合并",
+          "count": 21,
+          "pct": 13.4615
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "feature": "budget",
+      "title_en": "Monthly pet-care budget",
+      "title_zh": "每月饲养预算",
+      "unit": "HKD/month",
+      "categories": [
+        {
+          "code": 8,
+          "label_en": "900 to under 1500",
+          "label_zh": "900至不足1500港币",
+          "codes": [
+            8
+          ],
+          "count": 40,
+          "pct": 25.641
+        },
+        {
+          "code": 9,
+          "label_en": "1500 or more",
+          "label_zh": "1500港币及以上",
+          "codes": [
+            9
+          ],
+          "count": 78,
+          "pct": 50.0
+        },
+        {
+          "code": "pooled",
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "label_en": "Small categories combined",
+          "label_zh": "小样本类别合并",
+          "count": 38,
+          "pct": 24.359
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "feature": "years",
+      "title_en": "Long-term care commitment",
+      "title_zh": "饲养承诺年限",
+      "unit": "years",
+      "categories": [
+        {
+          "code": 2,
+          "label_en": "3 to under 6",
+          "label_zh": "3至不足6年",
+          "codes": [
+            2
+          ],
+          "count": 14,
+          "pct": 8.9744
+        },
+        {
+          "code": 3,
+          "label_en": "6 to under 10",
+          "label_zh": "6至不足10年",
+          "codes": [
+            3
+          ],
+          "count": 12,
+          "pct": 7.6923
+        },
+        {
+          "code": 5,
+          "label_en": "12 to under 15",
+          "label_zh": "12至不足15年",
+          "codes": [
+            5
+          ],
+          "count": 21,
+          "pct": 13.4615
+        },
+        {
+          "code": 6,
+          "label_en": "15 or more",
+          "label_zh": "15年及以上",
+          "codes": [
+            6
+          ],
+          "count": 96,
+          "pct": 61.5385
+        },
+        {
+          "code": "pooled",
+          "codes": [
+            1,
+            4
+          ],
+          "label_en": "Small categories combined",
+          "label_zh": "小样本类别合并",
+          "count": 13,
+          "pct": 8.3333
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "feature": "activity",
+      "title_en": "Preferred activity level",
+      "title_zh": "偏好活跃程度",
+      "unit": "level",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Very quiet",
+          "label_zh": "非常安静",
+          "codes": [
+            1
+          ],
+          "count": 27,
+          "pct": 17.3077
+        },
+        {
+          "code": 2,
+          "label_en": "Occasionally active",
+          "label_zh": "偶尔活跃",
+          "codes": [
+            2
+          ],
+          "count": 35,
+          "pct": 22.4359
+        },
+        {
+          "code": 3,
+          "label_en": "Moderate",
+          "label_zh": "适中",
+          "codes": [
+            3
+          ],
+          "count": 29,
+          "pct": 18.5897
+        },
+        {
+          "code": 4,
+          "label_en": "Active",
+          "label_zh": "活跃",
+          "codes": [
+            4
+          ],
+          "count": 30,
+          "pct": 19.2308
+        },
+        {
+          "code": 5,
+          "label_en": "Very active",
+          "label_zh": "非常活跃",
+          "codes": [
+            5
+          ],
+          "count": 35,
+          "pct": 22.4359
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "feature": "noise",
+      "title_en": "Noise tolerance",
+      "title_zh": "噪音接受程度",
+      "unit": "level",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Very low",
+          "label_zh": "非常低",
+          "codes": [
+            1
+          ],
+          "count": 30,
+          "pct": 19.2308
+        },
+        {
+          "code": 2,
+          "label_en": "Low",
+          "label_zh": "较低",
+          "codes": [
+            2
+          ],
+          "count": 20,
+          "pct": 12.8205
+        },
+        {
+          "code": 3,
+          "label_en": "Moderate",
+          "label_zh": "适中",
+          "codes": [
+            3
+          ],
+          "count": 25,
+          "pct": 16.0256
+        },
+        {
+          "code": 4,
+          "label_en": "High",
+          "label_zh": "较高",
+          "codes": [
+            4
+          ],
+          "count": 42,
+          "pct": 26.9231
+        },
+        {
+          "code": 5,
+          "label_en": "Very high",
+          "label_zh": "非常高",
+          "codes": [
+            5
+          ],
+          "count": 39,
+          "pct": 25.0
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "feature": "grooming",
+      "title_en": "Cleaning and grooming capacity",
+      "title_zh": "清洁与护理能力",
+      "unit": "level",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Very low",
+          "label_zh": "非常低",
+          "codes": [
+            1
+          ],
+          "count": 31,
+          "pct": 19.8718
+        },
+        {
+          "code": 2,
+          "label_en": "Low",
+          "label_zh": "较低",
+          "codes": [
+            2
+          ],
+          "count": 22,
+          "pct": 14.1026
+        },
+        {
+          "code": 3,
+          "label_en": "Moderate",
+          "label_zh": "适中",
+          "codes": [
+            3
+          ],
+          "count": 39,
+          "pct": 25.0
+        },
+        {
+          "code": 4,
+          "label_en": "High",
+          "label_zh": "较高",
+          "codes": [
+            4
+          ],
+          "count": 24,
+          "pct": 15.3846
+        },
+        {
+          "code": 5,
+          "label_en": "Very high",
+          "label_zh": "非常高",
+          "codes": [
+            5
+          ],
+          "count": 40,
+          "pct": 25.641
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "feature": "experience",
+      "title_en": "Pet ownership experience",
+      "title_zh": "宠物饲养经验",
+      "unit": "level",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "None",
+          "label_zh": "无经验",
+          "codes": [
+            1
+          ],
+          "count": 56,
+          "pct": 35.8974
+        },
+        {
+          "code": 2,
+          "label_en": "Some experience",
+          "label_zh": "有一定经验",
+          "codes": [
+            2
+          ],
+          "count": 52,
+          "pct": 33.3333
+        },
+        {
+          "code": 3,
+          "label_en": "Experienced",
+          "label_zh": "经验丰富",
+          "codes": [
+            3
+          ],
+          "count": 48,
+          "pct": 30.7692
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "feature": "pet_allowed",
+      "title_en": "Housing permission",
+      "title_zh": "居所是否允许饲养",
+      "unit": "boolean",
+      "categories": [
+        {
+          "code": "pooled",
+          "codes": [
+            1,
+            2
+          ],
+          "label_en": "Small categories combined",
+          "label_zh": "小样本类别合并",
+          "count": 156,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "feature": "backup",
+      "title_en": "Backup care arrangements",
+      "title_zh": "备用照护安排",
+      "unit": "boolean",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Yes",
+          "label_zh": "是",
+          "codes": [
+            1
+          ],
+          "count": 144,
+          "pct": 92.3077
+        },
+        {
+          "code": 2,
+          "label_en": "No",
+          "label_zh": "否",
+          "codes": [
+            2
+          ],
+          "count": 12,
+          "pct": 7.6923
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "feature": "allergy",
+      "title_en": "Reported allergy or uncertainty",
+      "title_zh": "报告过敏或不确定",
+      "unit": "checkbox",
+      "categories": [
+        {
+          "code": 0,
+          "label_en": "No known allergy",
+          "label_zh": "无已知动物相关过敏",
+          "codes": [
+            0
+          ],
+          "count": 135,
+          "pct": 86.5385
+        },
+        {
+          "code": 1,
+          "label_en": "Allergy reported or unsure",
+          "label_zh": "报告过敏或不确定",
+          "codes": [
+            1
+          ],
+          "count": 21,
+          "pct": 13.4615
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "feature": "alone_hours",
+      "title_en": "Continuous time away",
+      "title_zh": "连续离家时长",
+      "unit": "hours",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Under 4",
+          "label_zh": "0至不足4小时",
+          "codes": [
+            1
+          ],
+          "count": 25,
+          "pct": 16.0256
+        },
+        {
+          "code": 2,
+          "label_en": "4 to under 8",
+          "label_zh": "4至不足8小时",
+          "codes": [
+            2
+          ],
+          "count": 65,
+          "pct": 41.6667
+        },
+        {
+          "code": 3,
+          "label_en": "8 to under 10",
+          "label_zh": "8至不足10小时",
+          "codes": [
+            3
+          ],
+          "count": 33,
+          "pct": 21.1538
+        },
+        {
+          "code": 4,
+          "label_en": "10 to under 12",
+          "label_zh": "10至不足12小时",
+          "codes": [
+            4
+          ],
+          "count": 20,
+          "pct": 12.8205
+        },
+        {
+          "code": 5,
+          "label_en": "12–16",
+          "label_zh": "12至16小时",
+          "codes": [
+            5
+          ],
+          "count": 13,
+          "pct": 8.3333
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "feature": "away_nights",
+      "title_en": "Nights away per month",
+      "title_zh": "每月外宿晚数",
+      "unit": "nights/month",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "0",
+          "label_zh": "0晚",
+          "codes": [
+            1
+          ],
+          "count": 20,
+          "pct": 12.8205
+        },
+        {
+          "code": 2,
+          "label_en": "1–2",
+          "label_zh": "1至2晚",
+          "codes": [
+            2
+          ],
+          "count": 38,
+          "pct": 24.359
+        },
+        {
+          "code": 3,
+          "label_en": "3–5",
+          "label_zh": "3至5晚",
+          "codes": [
+            3
+          ],
+          "count": 55,
+          "pct": 35.2564
+        },
+        {
+          "code": 4,
+          "label_en": "6–10",
+          "label_zh": "6至10晚",
+          "codes": [
+            4
+          ],
+          "count": 43,
+          "pct": 27.5641
+        },
+        {
+          "code": 5,
+          "label_en": "11–20",
+          "label_zh": "11至20晚",
+          "codes": [
+            5
+          ],
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "code": 6,
+          "label_en": "21–30",
+          "label_zh": "21至30晚",
+          "codes": [
+            6
+          ],
+          "count": 0,
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "feature": "habitat_control",
+      "title_en": "Specialised habitat management",
+      "title_zh": "专门饲养环境管理",
+      "unit": "boolean",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Yes",
+          "label_zh": "是",
+          "codes": [
+            1
+          ],
+          "count": 67,
+          "pct": 42.9487
+        },
+        {
+          "code": 2,
+          "label_en": "No",
+          "label_zh": "否",
+          "codes": [
+            2
+          ],
+          "count": 89,
+          "pct": 57.0513
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "feature": "live_insects",
+      "title_en": "Live feeder insect preparation",
+      "title_zh": "活体饲料昆虫准备",
+      "unit": "boolean",
+      "categories": [
+        {
+          "code": 1,
+          "label_en": "Yes",
+          "label_zh": "是",
+          "codes": [
+            1
+          ],
+          "count": 38,
+          "pct": 24.359
+        },
+        {
+          "code": 2,
+          "label_en": "No",
+          "label_zh": "否",
+          "codes": [
+            2
+          ],
+          "count": 118,
+          "pct": 75.641
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "x": "Q3",
+      "y": "Q1",
+      "n": 156,
+      "cramers_v": 0.2489
+    },
+    {
+      "x": "Q2",
+      "y": "Q12",
+      "n": 156,
+      "cramers_v": 0.0782
+    },
+    {
+      "x": "Q8",
+      "y": "Q7",
+      "n": 156,
+      "cramers_v": 0.0
+    },
+    {
+      "x": "Q4",
+      "y": "Q10",
+      "n": 156,
+      "cramers_v": 0.1626
+    },
+    {
+      "x": "Q1",
+      "y": "Q9",
+      "n": 156,
+      "cramers_v": 0.0
+    }
+  ]
+}

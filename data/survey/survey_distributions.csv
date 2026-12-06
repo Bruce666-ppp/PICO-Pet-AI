@@ -1,0 +1,57 @@
+question,unit,code,label_en,label_zh,count,pct
+Q1,m²,1,Under 3,不足3平方米,0,0.0
+Q1,m²,6,12 to under 15,12至不足15平方米,10,6.4103
+Q1,m²,7,15 to under 30,15至不足30平方米,26,16.6667
+Q1,m²,8,30 or more,30平方米及以上,109,69.8718
+Q1,m²,pooled,Small categories combined,小样本类别合并,11,7.0513
+Q2,hours/day,1,Under 1,不足1小时,20,12.8205
+Q2,hours/day,2,1 to under 1.5,1至不足1.5小时,20,12.8205
+Q2,hours/day,4,2 to under 3,2至不足3小时,40,25.641
+Q2,hours/day,5,3 to under 5,3至不足5小时,55,35.2564
+Q2,hours/day,pooled,Small categories combined,小样本类别合并,21,13.4615
+Q3,HKD/month,8,900 to under 1500,900至不足1500港币,40,25.641
+Q3,HKD/month,9,1500 or more,1500港币及以上,78,50.0
+Q3,HKD/month,pooled,Small categories combined,小样本类别合并,38,24.359
+Q4,years,2,3 to under 6,3至不足6年,14,8.9744
+Q4,years,3,6 to under 10,6至不足10年,12,7.6923
+Q4,years,5,12 to under 15,12至不足15年,21,13.4615
+Q4,years,6,15 or more,15年及以上,96,61.5385
+Q4,years,pooled,Small categories combined,小样本类别合并,13,8.3333
+Q5,level,1,Very quiet,非常安静,27,17.3077
+Q5,level,2,Occasionally active,偶尔活跃,35,22.4359
+Q5,level,3,Moderate,适中,29,18.5897
+Q5,level,4,Active,活跃,30,19.2308
+Q5,level,5,Very active,非常活跃,35,22.4359
+Q6,level,1,Very low,非常低,30,19.2308
+Q6,level,2,Low,较低,20,12.8205
+Q6,level,3,Moderate,适中,25,16.0256
+Q6,level,4,High,较高,42,26.9231
+Q6,level,5,Very high,非常高,39,25.0
+Q7,level,1,Very low,非常低,31,19.8718
+Q7,level,2,Low,较低,22,14.1026
+Q7,level,3,Moderate,适中,39,25.0
+Q7,level,4,High,较高,24,15.3846
+Q7,level,5,Very high,非常高,40,25.641
+Q8,level,1,None,无经验,56,35.8974
+Q8,level,2,Some experience,有一定经验,52,33.3333
+Q8,level,3,Experienced,经验丰富,48,30.7692
+Q9,boolean,pooled,Small categories combined,小样本类别合并,156,100.0
+Q10,boolean,1,Yes,是,144,92.3077
+Q10,boolean,2,No,否,12,7.6923
+Q11,checkbox,0,No known allergy,无已知动物相关过敏,135,86.5385
+Q11,checkbox,1,Allergy reported or unsure,报告过敏或不确定,21,13.4615
+Q12,hours,1,Under 4,0至不足4小时,25,16.0256
+Q12,hours,2,4 to under 8,4至不足8小时,65,41.6667
+Q12,hours,3,8 to under 10,8至不足10小时,33,21.1538
+Q12,hours,4,10 to under 12,10至不足12小时,20,12.8205
+Q12,hours,5,12–16,12至16小时,13,8.3333
+Q13,nights/month,1,0,0晚,20,12.8205
+Q13,nights/month,2,1–2,1至2晚,38,24.359
+Q13,nights/month,3,3–5,3至5晚,55,35.2564
+Q13,nights/month,4,6–10,6至10晚,43,27.5641
+Q13,nights/month,5,11–20,11至20晚,0,0.0
+Q13,nights/month,6,21–30,21至30晚,0,0.0
+Q14,boolean,1,Yes,是,67,42.9487
+Q14,boolean,2,No,否,89,57.0513
+Q15,boolean,1,Yes,是,38,24.359
+Q15,boolean,2,No,否,118,75.641

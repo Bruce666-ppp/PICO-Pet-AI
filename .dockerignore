@@ -14,3 +14,14 @@ data/*.sqlite3
 data/*.sqlite3-*
 data/feedback.csv
 data/training
+.research_private
+**/.research_private
+**/*.xlsx
+**/*.xlsm
+**/*.xls
+**/PICO_Pet_Ownership_Survey_Responses_*.csv
+**/PICO_Anonymized_Survey_Responses_*.csv
+data/synthetic_survey_v1
+artifacts/survey_informed_v1
+artifacts/historical_v2
+**/.survey-dataset-*

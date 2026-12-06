@@ -1,0 +1,116 @@
+{
+  "preprocessing_version": "1.0",
+  "mapping_version": "wjx-exPZmnU-v1",
+  "source_filename": "PICO_Pet_Ownership_Survey_Responses_156.xlsx",
+  "input_sha256": "4cc3e0328fd9cac999c1f06382017b3c846a7c251b23af444bacbd048ede89b5",
+  "records_received": 156,
+  "records_accepted": 156,
+  "records_rejected": 0,
+  "source_columns": 32,
+  "questionnaire_dimensions": 15,
+  "removed_columns": [
+    "序号",
+    "提交答卷时间",
+    "所用时间",
+    "来源",
+    "来源详情",
+    "来自IP",
+    "11(J.其他过敏原填空内容)"
+  ],
+  "issues_by_question": {
+    "Q1": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q2": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q3": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q4": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q5": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q6": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q7": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q8": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q9": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q10": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q11": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q12": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q13": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q14": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    },
+    "Q15": {
+      "missing": 0,
+      "invalid": 0,
+      "contradictory_or_empty": 0
+    }
+  },
+  "verified_questions": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15"
+  ],
+  "unresolved_questions": [],
+  "release_policy": "Aggregate only. Public response-level consent has not been established."
+}

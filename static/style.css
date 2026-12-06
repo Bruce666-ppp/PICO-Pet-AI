@@ -858,3 +858,62 @@ body[data-pages-preview] #view-match > .panel { grid-column: 1 / -1; max-width: 
     button, .ink-button, .ink-button > span, .catalog-card, .allergy-disclosure { transition: none; }
     #submit[aria-busy=true]::before { animation: none; }
 }
+
+.research-lab { margin-top: 28px; }
+.research-header { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.research-header h3, .research-header h4, .research-block > h4 { margin: 0 0 10px; }
+.research-header p, .research-block > p { margin: 0 0 12px; }
+.research-control { display: grid; gap: 4px; font-size: 14px; }
+.research-control select { max-width: min(100%, 320px); }
+.research-content { display: grid; gap: 24px; }
+.research-block { min-width: 0; border-top: 1px solid var(--line); padding-top: 20px; }
+.research-stats {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px; margin: 0 0 14px;
+}
+.research-stats > div { background: var(--light-blue); padding: 10px 12px; border-radius: var(--radius-control); }
+.research-stats dt { color: var(--muted-strong); font-size: 13px; }
+.research-stats dd { color: var(--ink); margin: 2px 0 0; font: 600 clamp(16px, 2vw, 23px)/1.28 var(--title-font); }
+.research-distribution { display: grid; gap: 12px; }
+.research-series { padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.research-series > strong { display: block; margin: 0 0 4px; }
+.research-bar-row {
+    display: grid; grid-template-columns: minmax(92px, .8fr) minmax(72px, 3fr) minmax(90px, auto);
+    align-items: center; gap: 8px; margin-block: 5px; font-size: 13px;
+}
+.research-bar-row span:last-child { text-align: end; font-variant-numeric: tabular-nums; }
+.research-bar-row progress { width: 100%; height: 10px; accent-color: var(--action); }
+.research-bar-row.synthetic progress { accent-color: var(--chart-warm); }
+.research-bar-row.synthetic progress::-webkit-progress-value { background: var(--chart-warm); }
+.research-bar-row.synthetic progress::-moz-progress-bar { background: var(--chart-warm); }
+.research-detail { margin-block: 12px; }
+.research-detail summary { cursor: pointer; color: var(--action); font-weight: 700; }
+.research-table-wrap { overflow-x: auto; }
+.research-table { width: 100%; border-collapse: collapse; margin-block: 8px; font-size: 14px; }
+.research-table :is(th, td) { padding: 6px 8px; text-align: start; border-bottom: 1px solid var(--line); }
+.research-table th { background: var(--light-blue); color: var(--ink); }
+.research-pipeline {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px 20px; padding-inline-start: 22px; margin: 0;
+}
+.research-pipeline li { padding: 6px 0; }
+.research-pipeline span { display: block; overflow-wrap: anywhere; }
+.research-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.research-figure { margin: 0; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius-control); }
+.research-figure figcaption { font-weight: 700; }
+.research-figure svg { display: block; width: 100%; }
+.research-figure svg text { fill: var(--muted-strong); font: 10px var(--body-font); }
+.research-chart-axis { stroke: var(--control-border); fill: none; }
+.research-chart-line, .research-chart-validation, .research-chart-reference { fill: none; stroke-width: 2; }
+.research-chart-line { stroke: var(--action); }
+.research-chart-validation { stroke: var(--chart-warm); }
+.research-chart-reference { stroke: var(--muted); stroke-dasharray: 3 4; }
+.research-chart-point { fill: var(--action); fill-opacity: .66; }
+.research-checksum { overflow-wrap: anywhere; }
+.research-links { display: flex; gap: 8px 16px; flex-wrap: wrap; }
+@media (max-width: 680px) {
+    .research-header { flex-direction: column; gap: 8px; }
+    .research-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .research-charts { grid-template-columns: 1fr; }
+    .research-bar-row { grid-template-columns: minmax(68px, auto) minmax(44px, 1fr) minmax(70px, auto); gap: 6px; }
+}

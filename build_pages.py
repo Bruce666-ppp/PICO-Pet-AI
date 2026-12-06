@@ -4,7 +4,7 @@ import json
 import os
 from ipaddress import ip_address
 from pathlib import Path
-from shutil import copytree
+from shutil import copytree, ignore_patterns
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
@@ -36,6 +36,7 @@ def build(output, app_url=''):
     snapshots = {
         "info.json": "/api/info",
         "model.json": "/api/model",
+        "research.json": "/api/research",
         "community/posts.json": "/api/community/posts",
         "ratings-example.csv": "/api/training/template",
     }
@@ -57,7 +58,10 @@ def build(output, app_url=''):
             feed["author"] = "Community demo"
             files["community/posts.json"] = json.dumps(feed, ensure_ascii=False).encode("utf-8")
     output.mkdir(parents=True, exist_ok=True)
-    copytree(BASE / "static", output / "static")
+    copytree(BASE / "static", output / "static", ignore=ignore_patterns(
+        ".research_private", "*.xlsx", "*.xlsm", "*.xls",
+        "PICO_Pet_Ownership_Survey_Responses_*", "PICO_Anonymized_Survey_Responses_*",
+    ))
     (output / "index.html").write_text(index, encoding="utf-8")
     (output / ".nojekyll").touch()
     for name, content in files.items():

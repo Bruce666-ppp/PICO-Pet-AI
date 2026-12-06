@@ -12,6 +12,7 @@ from werkzeug.middleware.proxy_fix import ProxyFix
 from community import register_community
 from core import ALLERGY_CAUTION,ALLERGY_OPTIONS,BASE,DISPLAY_PETS,PET_TEXT,REAL_PETS,DEFAULT,INPUT_DIM,MODEL_EVALUATION_NOTE,USER_KEYS
 from decision import HTTP_STATUS,Status,decision
+from research_lab import public_research
 from training_lab import MAX_UPLOAD_BYTES, TrainingLab, template_csv
 
 def create_app(db_path=None,engine=None):
@@ -169,6 +170,10 @@ def create_app(db_path=None,engine=None):
                 state=state,state_label=state_label,
                 blocked=new['blocked']))
         return jsonify(changes=changes,before_count=len(before['recommendations']),after_count=len(after['recommendations']),mode=recommender.source)
+    @app.get('/api/research')
+    def research():
+        return jsonify(public_research())
+
     @app.get('/api/model')
     def model_info():
         recommender = lab.snapshot()
